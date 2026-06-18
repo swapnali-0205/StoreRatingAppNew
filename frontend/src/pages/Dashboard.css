@@ -1,0 +1,59 @@
+.dashboard-container{
+    min-height:100vh;
+    padding:40px;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.dashboard-title{
+    text-align:center;
+    color:white;
+    font-size:50px;
+    font-weight:bold;
+}
+
+.dashboard-subtitle{
+    text-align:center;
+    color:white;
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.dashboard-card{
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-10px);
+}
+
+.users-card{
+    background:linear-gradient(135deg,#ff6b6b,#ff8787);
+}
+
+.stores-card{
+    background:linear-gradient(135deg,#00c9a7,#00e6c3);
+}
+
+.ratings-card{
+    background:linear-gradient(135deg,#f7b731,#ffd166);
+}
+
+.dashboard-card h1{
+    font-size:60px;
+    margin:10px 0;
+}
+
+.dashboard-card h4{
+    font-size:28px;
+}
